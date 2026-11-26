@@ -172,7 +172,7 @@ const PROJECT = {
         {label:"Vanity", type:"oculto", w:50, h:78, d:45, note:"Costado del vanity (fondo 45)", shared:"V"}
       ],
       calc: "Lavabo 1 arranca en 78 − 1.5 = 76.5 → cesto = 76.5 − 1.5 − 40 = <b>35</b><br>Lavabo 2 termina en 363 − 50 − 35 = 278 → arranca en 278 − 85 = 193<br>Cajones en medio = 193 − 161.5 = <b>31.5</b><br>Tuberías dentro: Lavabo 1 interior 78–160 (tubería 78–100 ✓) · Lavabo 2 interior 194.5–276.5 (tubería 252–274 ✓)",
-      notes: "Altura terminada 85 (faldón de cubierta 4). Cuarzo y copete fuera de alcance DaiCo (no incluye piedra). Fondo de lavabos 55. Muebles de lavabo: frente falso de 10 arriba y 2 puertas abajo. Cajoneros: 3 cajones parejos. Melamina de 1.5. El drenaje queda fuera del centro de cada mueble de lavabo (≈30 cm); el sifón se corre por dentro del mueble."
+      notes: "Altura terminada 85 (faldón de cubierta 4). Cuarzo y copete fuera de alcance DaiCo (no incluye piedra). Fondo de lavabos 55. Muebles de lavabo: 2 puertas a la misma altura que los cajones y el cesto, con gola arriba. Cajoneros: 3 cajones parejos. Melamina de 1.5. El drenaje queda fuera del centro de cada mueble de lavabo (≈30 cm); el sifón se corre por dentro del mueble."
     },
     {
       id: "V", name: "Vanity", render: "img/render-vanity.jpg", low: true,
@@ -712,7 +712,7 @@ function spec(m,w){
     case 'asiento': o.shelves=evenS(ft,tp,1); break;
     case 'cajonbajo': { const sl=(hb-Z)/3; for(let k=0;k<3;k++) o.fronts.push({y0:Z+k*sl,f:sl-3,g:3}); break; }
     case 'cesto': o.fronts=[{y0:Z,f:hb-Z-3,g:3}]; break;
-    case 'lavabo': o.fronts=[{y0:Z,f:hb-Z-13,g:3,door:true},{y0:hb-10,f:10,g:0,falso:true}]; break;
+    case 'lavabo': o.fronts=[{y0:Z,f:hb-Z-3,g:3,door:true}]; break;
     case 'vanity1': o.fronts=[{y0:hb-10,f:10,g:0}]; break;
   }
   if(o.fronts.length){ o.fronts.forEach(fr=>{ o.chain.push([fr.y0,fr.y0+fr.f,f1(fr.f)]); if(fr.g) o.chain.push([fr.y0+fr.f,fr.y0+fr.f+fr.g,String(fr.g)]); }); }
