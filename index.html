@@ -141,7 +141,7 @@ const PROJECT = {
       notes: "Se descuentan 1.5 cm de holgura de instalación (descuadres). Zapateros: 5 repisas extraíbles para zapato abajo y 3 repisas fijas arriba, como en el render. El Esquinero A-B es el mismo módulo que aparece en el Muro A."
     },
     {
-      id: "C", name: "Muro C — Closet y tocador",
+      id: "C", name: "Muro C — Closet y asiento",
       length: 716, height: 210, gap: 1.5, gapSide: "der",
       adj: { izq: "Muro B", der: "Muro lavabos" },
       modules: [
@@ -153,37 +153,37 @@ const PROJECT = {
         {label:"Doble tubular 5", type:"tubular", auto:true, h:210, d:60},
         {label:"Doble tubular 6", type:"tubular", auto:true, h:210, d:60},
         {label:"Entrepañero", type:"entrepanero", w:40, h:210, d:60},
-        {label:"Tocador",     type:"tocador",  w:80,   h:210, d:60}
+        {label:"Asiento",     type:"asiento",  w:80,   h:45, d:60}
       ],
-      notes: "Primera parte espejo del Muro A (esquinero, 78.5, 60, 60, 78). Lo de en medio se reparte en partes iguales en dos dobles tubulares. Tocador: sin módulo, solo muro forrado de melamina y cajón flotado con cubierta (espejo no incluido). Entrepañero de 40 a toda la altura. Holgura de instalación de 1.5 cm."
+      notes: "Primera parte espejo del Muro A (esquinero, 78.5, 60, 60, 78). Lo de en medio se reparte en partes iguales en dos dobles tubulares. Asiento para cambiarse zapatos (80 × 45 × 60, cojín arriba): adentro dos espacios para zapato con un entrepaño en medio. El muro de atrás va forrado de melamina hasta el plafón. Entrepañero de 40 a toda la altura. Holgura de instalación de 1.5 cm."
     },
     {
       id: "L", name: "Muro lavabos", render: "img/render-lavabos.jpg", low: true,
-      length: 363, height: 80, counter: {from:0, to:313, h:80, t:4, label:"Cubierta: triplay + cuarzo · tarjas bajo cubierta"},
+      length: 363, height: 85, counter: {from:0, to:313, h:85, t:4, label:"Cubierta a 85 · faldón 4 · Cuarzo y copete fuera de alcance DaiCo (no incluye piedra)"},
       pipes: [78,89,100,252,263,274],
       modules: [
-        {label:"Fijo", type:"fijo", w:1.5, h:80, d:55},
-        {label:"Cajonero", type:"cajonbajo", w:40, h:80, d:55},
-        {label:"Cesto ropa sucia", type:"cesto", w:35, h:80, d:55},
-        {label:"Lavabo 1", type:"lavabo", w:85, h:80, d:55},
-        {label:"Cajones", type:"cajonbajo", w:31.5, h:80, d:55},
-        {label:"Lavabo 2", type:"lavabo", w:85, h:80, d:55},
-        {label:"Cesto ropa sucia", type:"cesto", w:35, h:80, d:55},
-        {label:"Vanity", type:"oculto", w:50, h:75, d:50, note:"Costado del vanity (fondo 50)", shared:"V"}
+        {label:"Fijo", type:"fijo", w:1.5, h:85, d:55},
+        {label:"Cajonero", type:"cajonbajo", w:40, h:85, d:55},
+        {label:"Cesto ropa sucia", type:"cesto", w:35, h:85, d:55},
+        {label:"Lavabo 1", type:"lavabo", w:85, h:85, d:55},
+        {label:"Cajones", type:"cajonbajo", w:31.5, h:85, d:55},
+        {label:"Lavabo 2", type:"lavabo", w:85, h:85, d:55},
+        {label:"Cesto ropa sucia", type:"cesto", w:35, h:85, d:55},
+        {label:"Vanity", type:"oculto", w:50, h:78, d:45, note:"Costado del vanity (fondo 45)", shared:"V"}
       ],
       calc: "Lavabo 1 arranca en 78 − 1.5 = 76.5 → cesto = 76.5 − 1.5 − 40 = <b>35</b><br>Lavabo 2 termina en 363 − 50 − 35 = 278 → arranca en 278 − 85 = 193<br>Cajones en medio = 193 − 161.5 = <b>31.5</b><br>Tuberías dentro: Lavabo 1 interior 78–160 (tubería 78–100 ✓) · Lavabo 2 interior 194.5–276.5 (tubería 252–274 ✓)",
-      notes: "Altura terminada 80 (cubierta de triplay + cuarzo, tarjas embutidas por debajo). Fondo de lavabos 55 (mueble + volado del cuarzo). Melamina de 1.5. El drenaje queda fuera del centro de cada mueble de lavabo (≈30 cm); el sifón se corre por dentro del mueble."
+      notes: "Altura terminada 85 (faldón de cubierta 4). Cuarzo y copete fuera de alcance DaiCo (no incluye piedra). Fondo de lavabos 55. Muebles de lavabo: frente falso de 10 arriba y 2 puertas abajo. Cajoneros: 3 cajones parejos. Melamina de 1.5. El drenaje queda fuera del centro de cada mueble de lavabo (≈30 cm); el sifón se corre por dentro del mueble."
     },
     {
       id: "V", name: "Vanity", render: "img/render-vanity.jpg", low: true,
-      length: 219, height: 75, counter: {from:0, to:219, h:75, t:4, label:"Cubierta de cuarzo a 75"},
+      length: 219, height: 78, counter: {from:0, to:219, h:78, t:4, label:"Cubierta a 78 · faldón 4 · Cuarzo y copete fuera de alcance DaiCo (no incluye piedra)"},
       modules: [
-        {label:"Esquina", type:"oculto", w:55, h:75, d:50, note:"Detrás del mueble de lavabo (fondo 55)"},
-        {label:"Cajonero", type:"cajonbajo", w:50, h:75, d:50},
-        {label:"Cajón largo", type:"vanity1", dh:15, w:114, h:75, d:50}
+        {label:"Esquina", type:"oculto", w:55, h:78, d:45, note:"Detrás del mueble de lavabo (fondo 55)"},
+        {label:"Cajonero", type:"cajonbajo", w:50, h:78, d:45},
+        {label:"Cajón largo", type:"vanity1", w:114, h:78, d:45}
       ],
       calc: "Tramo 219 − esquina 55 (fondo de lavabos) − cajonero 50 = <b>114</b> de cajón largo",
-      notes: "Altura terminada 75 (5 cm más bajo que los lavabos). Fondo 50. Los primeros 55 quedan en la esquina detrás del mueble de lavabo (sin cajones, para que no choquen). Cajón largo flotado hasta el muro del baño, con frente de 15 cm."
+      notes: "Altura terminada 78 (7 cm más bajo que los lavabos de 85). Fondo 45. Los primeros 55 quedan en la esquina detrás del mueble de lavabo (sin cajones, para que no choquen). Cajón largo flotado hasta el muro del baño, con frente de 10 cm sin gola (apertura por abajo)."
     }
   ]
 };
@@ -222,19 +222,19 @@ const ROOM1 = {
 };
 ROOM1.walls.push({
   id: "L", name: "Muro lavabos", render: "img/r1-lavabo.jpg",
-  length: 253, height: 210,
+  length: 253, height: 240,
   adj: { izq: "Muro de 45 (baño)", der: "Puerta de entrada" },
-  counter: {from:0, to:253, h:80, t:4, label:"Cubierta a 80 · 40 de fondo en vanity, 55 en lavabo"},
+  counter: {from:0, to:253, h:85, t:4, label:"Lavabo a 85 · vanity a 78 · faldón 4 · Cuarzo y copete fuera de alcance DaiCo (no incluye piedra)"},
   pipes: [168, 179.5, 191],
-  upper: [ {label:"Entrepañero", x:0, w:30, y0:80, h:130, d:40, sideways:true} ],
+  upper: [ {label:"Torre de entrepaños", x:0, w:30, y0:78, h:162, d:40, sideways:true} ],
   modules: [
-    {label:"Vanity", type:"vanity1", w:93, h:80, d:40},
-    {label:"Cajonero", type:"cajonbajo", w:40, h:80, d:55},
-    {label:"Lavabo", type:"lavabo", w:80, h:80, d:55},
-    {label:"Cajonero", type:"cajonbajo", w:40, h:80, d:55}
+    {label:"Vanity", type:"vanity1", w:93, h:78, d:45},
+    {label:"Cajonero", type:"cajonbajo", w:40, h:85, d:55},
+    {label:"Lavabo", type:"lavabo", w:80, h:85, d:55},
+    {label:"Cajonero", type:"cajonbajo", w:40, h:85, d:55}
   ],
-  calc: "Tuberías: 168 desde el muro de 45 y 62 desde la puerta → 253 − 168 − 62 = <b>23</b> de grupo (tubería · drenaje · tubería)<br>Lavabo: cajonero 40 + lavabo 80 + cajonero 40 = <b>160</b>, desde la puerta<br>Mueble de lavabo de 133 a 213 desde el muro de 45 → interior 134.5–211.5, tubería 168–191 ✓<br>Restan 253 − 160 = <b>93</b> de vanity (40 de fondo) · entrepañero de lado arriba de la cubierta (30 a lo largo del muro × 40 de fondo, alto 130), junto al muro de 45",
-  notes: "La cubierta corre a 80 en todo el muro: 55 de fondo en la zona de lavabo y baja a 40 donde empieza el vanity. Vanity con un solo cajón delgado arriba, libre abajo. El entrepañero arranca sobre la cubierta del vanity (de 80 a 210) y va de lado: es un módulo de 40 × 30 girado, así que ocupa 30 a lo largo del muro y 40 de fondo, y sus repisas abren hacia el lavabo."
+  calc: "Tuberías: 168 desde el muro de 45 y 62 desde la puerta → 253 − 168 − 62 = <b>23</b> de grupo (tubería · drenaje · tubería)<br>Lavabo: cajonero 40 + lavabo 80 + cajonero 40 = <b>160</b>, desde la puerta<br>Mueble de lavabo de 133 a 213 desde el muro de 45 → interior 134.5–211.5, tubería 168–191 ✓<br>Restan 253 − 160 = <b>93</b> de vanity (45 de fondo) · torre de entrepaños de lado sobre la cubierta del vanity: 78 + 162 = <b>240</b> (altura de puerta)",
+  notes: "Lavabo a 85 con 55 de fondo; el vanity baja a 78 con 45 de fondo. Cuarzo y copete fuera de alcance DaiCo (no incluye piedra). Vanity con un cajón de 10 sin gola (apertura por abajo), libre abajo. Torre de entrepaños sobre la cubierta del vanity, de 78 a 240 (altura de puerta): 30 a lo largo del muro × 40 de fondo × 162 de alto, 3 repisas (4 espacios), abre hacia el lavabo."
 });
 const ROOM2 = {
   id: "rec2",
@@ -258,21 +258,21 @@ const ROOM2 = {
     },
     {
       id: "L", name: "Muro lavabos", render: "img/r2-lavabo.jpg",
-      length: 417.3, height: 210,
+      length: 417.3, height: 240,
       adj: { izq: "Muro lado baño", der: "Muro lado entrada" },
-      counter: {from:120, to:417.3, h:80, t:4, label:"Cubierta a 80 · 55 de fondo en lavabo, 40 en vanity"},
+      counter: {from:120, to:417.3, h:85, t:4, label:"Lavabo a 85 · vanity a 78 · faldón 4 · Cuarzo y copete fuera de alcance DaiCo (no incluye piedra)"},
       pipes: [180.5, 191.3, 202.1],
-      upper: [ {label:"Torre de entrepaños", x:387.3, w:30, y0:80, h:130, d:40, sideways:true} ],
+      upper: [ {label:"Torre de entrepaños", x:387.3, w:30, y0:78, h:162, d:40, sideways:true} ],
       modules: [
         {label:"Zapatera 1", type:"zapfijo", w:60, h:210, d:55},
         {label:"Zapatera 2", type:"zapfijo", w:60, h:210, d:55},
-        {label:"Cajonero", type:"cajonbajo", w:50, h:80, d:55},
-        {label:"Lavabo", type:"lavabo", w:80, h:80, d:55},
-        {label:"Cajonero", type:"cajonbajo", w:50, h:80, d:55},
-        {label:"Vanity", type:"vanity1", w:117.3, h:80, d:40}
+        {label:"Cajonero", type:"cajonbajo", w:50, h:85, d:55},
+        {label:"Lavabo", type:"lavabo", w:80, h:85, d:55},
+        {label:"Cajonero", type:"cajonbajo", w:50, h:85, d:55},
+        {label:"Vanity", type:"vanity1", w:117.3, h:78, d:45}
       ],
-      calc: "Zapatera doble 60 + 60 = 120 · cajonero 50 + lavabo 80 + cajonero 50 = 180<br>Vanity = 417.3 − 120 − 180 = <b>117.3</b> (40 de fondo: se remete 15 respecto a los 55 del lavabo)<br>Tuberías: 180.5 desde la zapatera y 215.2 desde el otro muro → grupo de <b>21.6</b><br>Mueble de lavabo de 170 a 250 → interior 171.5–248.5, tubería 180.5–202.1 ✓",
-      notes: "Zapatera doble de 55 de fondo a toda la altura, con repisas fijas. Vanity con un solo cajón arriba a todo lo ancho, libre abajo. Torre de entrepaños igual que en la Recámara 1: de lado sobre la cubierta, 30 a lo largo del muro × 40 de fondo × 130 de alto, abre hacia el lavabo."
+      calc: "Zapatera doble 60 + 60 = 120 · cajonero 50 + lavabo 80 + cajonero 50 = 180<br>Vanity = 417.3 − 120 − 180 = <b>117.3</b> (45 de fondo: se remete 10 respecto a los 55 del lavabo)<br>Tuberías: 180.5 desde la zapatera y 215.2 desde el otro muro → grupo de <b>21.6</b><br>Mueble de lavabo de 170 a 250 → interior 171.5–248.5, tubería 180.5–202.1 ✓",
+      notes: "Zapatera doble de 55 de fondo a toda la altura, con repisas fijas. Lavabo a 85, vanity a 78. Cuarzo y copete fuera de alcance DaiCo (no incluye piedra). Vanity con un cajón de 10 sin gola (apertura por abajo), libre abajo. Torre de entrepaños igual que en la Recámara 1: de lado sobre la cubierta del vanity, de 78 a 240 (altura de puerta), 30 × 40 × 162, 3 repisas (4 espacios)."
     }
   ]
 };
@@ -309,19 +309,19 @@ const ROOM3 = {
     },
     {
       id: "L", name: "Muro lavabos", render: "img/r3-lavabo.jpg",
-      length: 241.9, height: 210,
+      length: 241.9, height: 240,
       adj: { izq: "Remetimiento 60", der: "Muro de la entrada" },
-      counter: {from:0, to:241.9, h:80, t:4, label:"Cubierta a 80 · 55 de fondo en lavabo, 40 en vanity"},
+      counter: {from:0, to:241.9, h:85, t:4, label:"Lavabo a 85 · vanity a 78 · faldón 4 · Cuarzo y copete fuera de alcance DaiCo (no incluye piedra)"},
       pipes: [73, 83.25, 93.5],
-      upper: [ {label:"Torre de entrepaños", x:221.9, w:20, y0:80, h:130, d:40, sideways:true} ],
+      upper: [ {label:"Torre de entrepaños", x:221.9, w:20, y0:78, h:162, d:40, sideways:true} ],
       modules: [
-        {label:"Cajonero", type:"cajonbajo", w:40, h:80, d:55},
-        {label:"Lavabo", type:"lavabo", w:70, h:80, d:55},
-        {label:"Cajonero", type:"cajonbajo", w:40, h:80, d:55},
-        {label:"Vanity", type:"vanity1", auto:true, h:80, d:40}
+        {label:"Cajonero", type:"cajonbajo", w:40, h:85, d:55},
+        {label:"Lavabo", type:"lavabo", w:70, h:85, d:55},
+        {label:"Cajonero", type:"cajonbajo", w:40, h:85, d:55},
+        {label:"Vanity", type:"vanity1", auto:true, h:78, d:45}
       ],
       calc: "Muro de lavabos = 355.4 − 113.5 = <b>241.9</b> (en la libreta: 242.?)<br>Cajonero 40 + lavabo 70 + cajonero 40 = 150 → vanity = 241.9 − 150 = <b>91.9</b><br>Tuberías: 73 desde el remetimiento y 148.4 desde el muro de la entrada → grupo de <b>20.5</b><br>Mueble de lavabo de 40 a 110 → interior 41.5–108.5, tubería 73–93.5 ✓",
-      notes: "Este muro está 60 cm más atrás que el de las zapateras. Vanity con un cajón arriba, 40 de fondo (se remete 15). Torre de entrepaños de lado sobre la cubierta: 20 a lo largo del muro × 40 de fondo × 130 de alto, abre hacia el lavabo."
+      notes: "Este muro está 60 cm más atrás que el de las zapateras. Lavabo a 85, vanity a 78 con 45 de fondo (se remete 10). Cuarzo y copete fuera de alcance DaiCo (no incluye piedra). Vanity con un cajón de 10 sin gola (apertura por abajo). Torre de entrepaños de lado sobre la cubierta del vanity, de 78 a 240 (altura de puerta): 20 a lo largo del muro × 40 de fondo × 162 de alto, 3 repisas (4 espacios)."
     }
   ]
 };
@@ -334,23 +334,23 @@ const ROOMH = {
   walls: [
     {
       id: "C", name: "Closet", render: "img/rh-closet.jpg",
-      length: 235.6, height: 320, gap: 3, gapSide: "ambos",
+      length: 235.6, height: 298, gap: 3, gapSide: "ambos", zoclo: 5,
       modules: [
-        {label:"Doble tubular 1", type:"tubular", auto:true, h:210, d:60},
-        {label:"Doble tubular 2", type:"tubular", auto:true, h:210, d:60},
-        {label:"Cajonero", type:"cajonero", w:60, h:210, d:60},
-        {label:"Entrepañero", type:"entrepanero", w:40, h:210, d:60}
+        {label:"Doble tubular 1", type:"tubular", auto:true, h:195, d:60},
+        {label:"Doble tubular 2", type:"tubular", auto:true, h:195, d:60},
+        {label:"Cajonero", type:"cajonero", w:60, h:195, d:60},
+        {label:"Entrepañero", type:"entrepanero", w:50, h:195, d:60}
       ],
-      upperRow: { y0: 210, h: 110, n: 3, label: "Perchero elevable", d: 60 },
-      calc: "Holgura 1.5 + 1.5 = 3 → 235.6 − 3 = <b>232.6</b> útiles<br>Abajo: 232.6 − entrepañero 40 − cajonero 60 = 132.6 → más de 120 → 2 dobles tubulares de <b>66.3</b><br>Arriba: 232.6 ÷ 3 = <b>77.53</b> cada perchero elevable<br>Alturas: abajo 210 (zoclo 10 + 200) · arriba 110 · total <b>320</b>",
-      notes: "Arriba va distribuido distinto que abajo: 3 percheros elevables iguales a todo lo ancho. Abajo: 2 dobles tubulares, cajonero (cajones abajo, repisas arriba) y entrepañero de 40 a la derecha."
+      upperRow: { y0: 195, h: 100, n: 3, label: "Perchero elevable", d: 60 },
+      calc: "Holgura 1.5 + 1.5 = 3 → 235.6 − 3 = <b>232.6</b> útiles<br>Abajo: 232.6 − entrepañero 50 − cajonero 60 = 122.6 → más de 120 → 2 dobles tubulares de <b>61.3</b><br>Arriba: 232.6 ÷ 3 = <b>77.53</b> cada perchero elevable<br>Alturas (plafón de 280–300): zoclo 5 + mueble 190 = 195 abajo · perchero elevable 100 · tapa 1.5 + 1.5 → total <b>298</b>",
+      notes: "Plafón de 2.80 a 3.00: el closet baja 25 cm respecto al diseño original (zoclo de 5 en vez de 10, mueble de abajo de 190 en vez de 200, perchero elevable de 100 en vez de 110). Altura total del mueble 298. Entrepañero de 50, cajonero con 4 cajones abajo y repisas arriba."
     }
   ]
 };
 const ROOMS = { principal: PROJECT, rec1: ROOM1, rec2: ROOM2, rec3: ROOM3, huespedes: ROOMH };
 /* ================================= */
 
-const KEY_BASE="medidas_v23_";
+const KEY_BASE="medidas_v24_";
 let roomId = (location.hash||"").replace("#","");
 if(!ROOMS[roomId]) roomId="principal";
 let KEY=KEY_BASE+roomId, data;
@@ -365,7 +365,7 @@ function loadRoom(id){
 let cur = "planta";
 loadRoom(roomId);
 const save = ()=>{ try{localStorage.setItem(KEY,JSON.stringify(data))}catch(e){} };
-const TYPES = {elevable:"Perchero elevable", zapfijo:"Zapatera (repisas fijas)", vanity1:"Vanity (cajón delgado)", zaptub:"Zapatero tubular", fijo:"Fijo", cajonbajo:"Cajonero bajo", cesto:"Cesto ropa sucia", lavabo:"Mueble de lavabo", oculto:"Esquina / costado", flotado:"Cajón largo flotado", tubular:"Doble tubular", cajonero:"Cajonero", zapatero:"Zapatero", entrepanero:"Entrepañero", tocador:"Tocador (muro forrado + cajón flotado)", esquinero:"Esquinero tubular (L)"};
+const TYPES = {elevable:"Perchero elevable", zapfijo:"Zapatera (repisas fijas)", vanity1:"Vanity (cajón delgado)", zaptub:"Zapatero tubular", fijo:"Fijo", cajonbajo:"Cajonero bajo", cesto:"Cesto ropa sucia", lavabo:"Mueble de lavabo", oculto:"Esquina / costado", flotado:"Cajón largo flotado", tubular:"Doble tubular", cajonero:"Cajonero", zapatero:"Zapatero", entrepanero:"Entrepañero", asiento:"Asiento (zapatos abajo, cojín arriba)", esquinero:"Esquinero tubular (L)"};
 const WOOD="#d9c2a5", WOOD_S="#7a5534", INNER="#efe4d4", LED="#f5c518", MONO='font-family="IBM Plex Mono"';
 const f1 = n => (Math.round(n*100)/100).toString();
 
@@ -694,6 +694,38 @@ function roomPlan3(){
 }
 
 /* -------- Elevación -------- */
+/* -------- Especificación interna de cada módulo (la usan el plano con medidas, la vista terminada y el 3D) -------- */
+function zOf(w){ return w.zoclo ?? 10; }
+function evenS(a,b,n,T=1.5){ const sp=(b-a-n*T)/(n+1); return Array.from({length:n},(_,k)=>a+sp*(k+1)+T*k); }
+function spec(m,w){
+  const T=1.5, Z=zOf(w), h=m.h||210, ft=Z+T, tp=h-T, r1=v=>Math.round(v*10)/10;
+  const o={Z,h,T,shelves:[],drawers:[],rods:[],trays:[],fronts:[],chain:[]};
+  const ct=w.counter?w.counter.t:4, hb=h-ct;
+  switch(m.type){
+    case 'tubular': o.rods=[h-14, r1(h/2)]; break;
+    case 'esquinero': o.rods=[h-14]; break;
+    case 'cajonero': { let y=ft; for(let k=0;k<4;k++){ o.drawers.push({y0:y,f:21,g:3}); y+=24; } o.shelves=[y,...evenS(y+T,tp,2)]; break; }
+    case 'zapatero': { const e=115; o.trayH=(e-ft)/5; for(let k=0;k<5;k++) o.trays.push(ft+k*o.trayH); o.shelves=[e,...evenS(e+T,tp,2)]; break; }
+    case 'zaptub': o.rods=[h-14]; o.shelves=[...evenS(ft,110,4),110]; break;
+    case 'zapfijo': o.shelves=evenS(ft,tp,7); break;
+    case 'entrepanero': o.shelves=evenS(ft,tp,5); break;
+    case 'asiento': o.shelves=evenS(ft,tp,1); break;
+    case 'cajonbajo': { const sl=(hb-Z)/3; for(let k=0;k<3;k++) o.fronts.push({y0:Z+k*sl,f:sl-3,g:3}); break; }
+    case 'cesto': o.fronts=[{y0:Z,f:hb-Z-3,g:3}]; break;
+    case 'lavabo': o.fronts=[{y0:Z,f:hb-Z-13,g:3,door:true},{y0:hb-10,f:10,g:0,falso:true}]; break;
+    case 'vanity1': o.fronts=[{y0:hb-10,f:10,g:0}]; break;
+  }
+  if(o.fronts.length){ o.fronts.forEach(fr=>{ o.chain.push([fr.y0,fr.y0+fr.f,f1(fr.f)]); if(fr.g) o.chain.push([fr.y0+fr.f,fr.y0+fr.f+fr.g,String(fr.g)]); }); }
+  else if(o.rods.length && !o.shelves.length){ const rs=[...o.rods].sort((a,b)=>a-b); let a=0; rs.forEach(r=>{ o.chain.push([a,r,f1(r-a)]); a=r; }); o.chain.push([a,h,f1(h-a)]); }
+  else if(o.shelves.length||o.drawers.length){
+    const sol=[[Z,ft],...o.shelves.map(y=>[y,y+T]),[tp,h]];
+    o.drawers.forEach(d=>sol.push([d.y0,d.y0+d.f+d.g,`${d.f}+${d.g}`]));
+    if(o.trays.length) sol.push([ft,115,`5×${f1(o.trayH)}`]);
+    sol.sort((a,b)=>a[0]-b[0]);
+    for(let i=0;i<sol.length;i++){ if(sol[i][2]) o.chain.push(sol[i]); if(i<sol.length-1){ const a=sol[i][1], b=sol[i+1][0]; if(b-a>0.5) o.chain.push([a,b,f1(b-a)]); } }
+  }
+  return o;
+}
 function elevation(w){
   const S=w.low?3:2.3, run=runLen(w), L=Math.max(run, w.length||0), gap=Math.max(0,gapOf(w));
   const PL=70, PR=70, PT=w.low?50:((w.upper||w.upperRow)?75:40), PB=140, W=L*S, H=w.height*S;
@@ -706,10 +738,16 @@ function elevation(w){
   const ledV=(x,y1,y2)=>`<line x1="${x}" y1="${y1}" x2="${x}" y2="${y2}" stroke="${LED}" stroke-width="3"/>`;
   const LOW=new Set(["fijo","cajonbajo","cesto","lavabo","oculto","flotado","vanity1"]);
   const ct = w.counter ? w.counter.t : 0;
+  const Zw=zOf(w), DC="#7a5a2a", GOLA="#5b3d24";
+  const chain=(xr,segs,left=true)=>{ segs.forEach(([a,b,t])=>{ if(b-a<0.4) return; g+=dimV(xr,Y(a),Y(b),t,left,DC,9); }); };
+  const shelfL=(m,yy)=>`<rect x="${X(m.x)+2}" y="${Y(yy+1.5)}" width="${m.w*S-4}" height="${1.5*S}" fill="${WOOD_S}"/>`;
+  const rodL=(m,yy)=>`<line x1="${X(m.x)+4}" y1="${Y(yy)}" x2="${X(m.x+m.w)-4}" y2="${Y(yy)}" stroke="#555" stroke-width="3" stroke-linecap="round"/>
+      <text x="${X(m.x)+6}" y="${Y(yy)-5}" font-size="9" fill="#444" ${MONO}>tubo a ${f1(yy)}</text>`;
+  const depthT=(m,y)=>`<text x="${X(m.x+m.w/2)}" y="${y}" text-anchor="middle" font-size="10" fill="#8a7a64" ${MONO}>fondo ${m.d}</text>`;
   layout(w).map(m=>({...m,x:m.x+off})).forEach(m=>{
-    const z=10;
+    const z=Zw, sp=spec(m,w);
     if(LOW.has(m.type)){
-      const top = m.h - (m.type==="oculto"?0:ct);   // donde termina el mueble bajo la cubierta
+      const top = m.h - (m.type==="oculto"?0:ct);
       if(m.type==="oculto"){
         g+=`<rect x="${X(m.x)}" y="${Y(m.h)}" width="${m.w*S}" height="${m.h*S}" fill="url(#hatch${w.id})" stroke="#9a8d7b" stroke-dasharray="4 3"/>`;
         const words=(m.note||"").split(" "); const mid=Math.ceil(words.length/2);
@@ -718,38 +756,34 @@ function elevation(w){
       } else if(m.type==="fijo"){
         g+=`<rect x="${X(m.x)}" y="${Y(top)}" width="${m.w*S}" height="${top*S}" fill="${WOOD_S}"/>`;
       } else if(m.type==="vanity1"){
-        const dh=(m.dh||12)+3;
-        g+=`<rect x="${X(m.x)}" y="${Y(top)}" width="${m.w*S}" height="${dh*S}" fill="${WOOD}" stroke="${WOOD_S}" stroke-width="1.5"/>
-        <line x1="${X(m.x+m.w/2)-20}" y1="${Y(top)+8}" x2="${X(m.x+m.w/2)+20}" y2="${Y(top)+8}" stroke="${WOOD_S}" stroke-width="2"/>
-        <line x1="${X(m.x)}" y1="${Y(top-dh)}" x2="${X(m.x)}" y2="${Y(0)}" stroke="#bbb" stroke-dasharray="3 3"/>
-        <text x="${X(m.x)+8}" y="${Y(top)+18}" font-size="10" fill="#5d5346">Cajón delgado</text>
-        <text x="${X(m.x+m.w/2)}" y="${Y((top-dh)/2)+4}" text-anchor="middle" font-size="10" fill="#8a7a64">Libre abajo</text>`;
-        g+=dimV(X(m.x+m.w)-14,Y(top-dh),Y(top),"≈"+dh,true,"#8a7a64",10);
+        const fr=sp.fronts[0];
+        g+=`<rect x="${X(m.x)}" y="${Y(top)}" width="${m.w*S}" height="${fr.f*S}" fill="${WOOD}" stroke="${WOOD_S}" stroke-width="1.5"/>
+        <line x1="${X(m.x)}" y1="${Y(fr.y0)}" x2="${X(m.x)}" y2="${Y(0)}" stroke="#bbb" stroke-dasharray="3 3"/>
+        <text x="${X(m.x+m.w/2)}" y="${Y(top)+14}" text-anchor="middle" font-size="9.5" fill="#5d5346">Cajón ${fr.f} · sin gola · apertura por abajo</text>
+        <text x="${X(m.x+m.w/2)}" y="${Y(fr.y0/2)+4}" text-anchor="middle" font-size="10" fill="#8a7a64">Libre abajo</text>`;
+        chain(X(m.x+m.w)-10,[[fr.y0,top,String(fr.f)],[0,fr.y0,f1(fr.y0)+" libre"]]);
+        g+=dimV(X(m.x)+12,Y(0),Y(m.h),`cubierta a ${m.h}`,false,"#3a5f8a",10);
       } else if(m.type==="flotado"){
-        const fb=30; // flotado: libre abajo
+        const fb=30;
         g+=`<rect x="${X(m.x)}" y="${Y(top)}" width="${m.w*S}" height="${(top-fb)*S}" fill="${WOOD}" stroke="${WOOD_S}" stroke-width="1.5"/>
-        <line x1="${X(m.x+m.w/2)-20}" y1="${Y(top)+10}" x2="${X(m.x+m.w/2)+20}" y2="${Y(top)+10}" stroke="${WOOD_S}" stroke-width="2"/>
         <text x="${X(m.x+m.w/2)}" y="${Y(fb/2)+4}" text-anchor="middle" font-size="10" fill="#8a7a64">Flotado</text>`;
         g+=dimV(X(m.x+m.w)-14,Y(0),Y(fb),"≈"+fb,true,"#8a7a64",10);
       } else {
         g+=`<rect x="${X(m.x)}" y="${Y(top)}" width="${m.w*S}" height="${top*S}" fill="${INNER}" stroke="${WOOD_S}" stroke-width="1.5"/>
-        <rect x="${X(m.x)}" y="${Y(z)}" width="${m.w*S}" height="${z*S}" fill="${WOOD}" stroke="${WOOD_S}"/>`;
-        const fh=top-z;
-        if(m.type==="cajonbajo"){ for(let k=0;k<3;k++){ const y0=z+k*fh/3;
-          g+=`<rect x="${X(m.x)+2}" y="${Y(y0+fh/3)+1}" width="${m.w*S-4}" height="${fh/3*S-2}" fill="${WOOD}" stroke="${WOOD_S}"/>
-          <line x1="${X(m.x+m.w/2)-10}" y1="${Y(y0+fh/3)+6}" x2="${X(m.x+m.w/2)+10}" y2="${Y(y0+fh/3)+6}" stroke="${WOOD_S}" stroke-width="2"/>`; } }
-        if(m.type==="cesto"){
-          g+=`<rect x="${X(m.x)+2}" y="${Y(top)+1}" width="${m.w*S-4}" height="${fh*S-2}" fill="${WOOD}" stroke="${WOOD_S}"/>
-          <line x1="${X(m.x+m.w/2)-10}" y1="${Y(top)+6}" x2="${X(m.x+m.w/2)+10}" y2="${Y(top)+6}" stroke="${WOOD_S}" stroke-width="2"/>
-          <text x="${X(m.x+m.w/2)}" y="${Y(z+fh/2)-6}" text-anchor="middle" font-size="10" fill="#5d5346">Cesto</text>
-          <text x="${X(m.x+m.w/2)}" y="${Y(z+fh/2)+8}" text-anchor="middle" font-size="10" fill="#5d5346">abatible</text>`; }
-        if(m.type==="lavabo"){
-          g+=`<rect x="${X(m.x)+2}" y="${Y(top)+1}" width="${m.w*S/2-3}" height="${fh*S-2}" fill="${WOOD}" stroke="${WOOD_S}"/>
-          <rect x="${X(m.x+m.w/2)+1}" y="${Y(top)+1}" width="${m.w*S/2-3}" height="${fh*S-2}" fill="${WOOD}" stroke="${WOOD_S}"/>
-          <line x1="${X(m.x+m.w/2)-6}" y1="${Y(top)+8}" x2="${X(m.x+m.w/2)-6}" y2="${Y(top)+30}" stroke="${WOOD_S}" stroke-width="2"/>
-          <line x1="${X(m.x+m.w/2)+6}" y1="${Y(top)+8}" x2="${X(m.x+m.w/2)+6}" y2="${Y(top)+30}" stroke="${WOOD_S}" stroke-width="2"/>`; }
+        <rect x="${X(m.x)+6}" y="${Y(z)}" width="${m.w*S-12}" height="${z*S}" fill="${WOOD}" stroke="${WOOD_S}"/>`;
+        sp.fronts.forEach(fr=>{
+          const cols=fr.door?2:1, fw=m.w/cols;
+          for(let c=0;c<cols;c++) g+=`<rect x="${X(m.x+c*fw)+1.5}" y="${Y(fr.y0+fr.f)+1}" width="${fw*S-3}" height="${fr.f*S-2}" fill="${WOOD}" stroke="${WOOD_S}"/>`;
+          if(fr.g) g+=`<rect x="${X(m.x)}" y="${Y(fr.y0+fr.f+fr.g)}" width="${m.w*S}" height="${fr.g*S}" fill="${GOLA}"/>`;
+          if(fr.falso) g+=`<text x="${X(m.x+m.w/2)}" y="${Y(fr.y0+fr.f/2)+4}" text-anchor="middle" font-size="9" fill="#5d5346">frente falso</text>`;
+          if(fr.door) g+=`<text x="${X(m.x+m.w/2)}" y="${Y(fr.y0+fr.f/2)+4}" text-anchor="middle" font-size="9" fill="#5d5346">2 puertas</text>`;
+        });
+        if(m.type==="cesto") g+=`<text x="${X(m.x+m.w/2)}" y="${Y(z+(top-z)/2)+4}" text-anchor="middle" font-size="10" fill="#5d5346">Cesto abatible</text>`;
+        chain(X(m.x+m.w)-8,[[0,z,String(z)],...sp.chain]);
+        if(m.type==="lavabo") g+=dimV(X(m.x)+12,Y(0),Y(m.h),`cubierta a ${m.h}`,false,"#3a5f8a",10);
       }
-      if(m.type!=="fijo") g+=`<text x="${X(m.x+m.w/2)}" y="${Y(0)+58}" text-anchor="middle" font-size="${m.w<40?10:12}" font-weight="600">${m.type==="cesto"?"Cesto":m.label}</text>`;
+      if(m.type!=="fijo"){ g+=`<text x="${X(m.x+m.w/2)}" y="${Y(0)+58}" text-anchor="middle" font-size="${m.w<40?10:12}" font-weight="600">${m.type==="cesto"?"Cesto":m.label}</text>`;
+        g+=depthT(m,Y(0)+72); }
       g+=dimH(X(m.x),X(m.x+m.w),Y(0)+26,f1(m.w));
       return;
     }
@@ -757,82 +791,65 @@ function elevation(w){
       const vis=m.vis??30, hid=m.w-vis, side=m.side||"der";
       const xv = side==="der"? m.x : m.x+hid;
       const xh = side==="der"? m.x+vis : m.x;
-      const ry = m.h-12, adj=(w.adj||{})[side]||"muro lateral";
+      const ry = sp.rods[0], adj=(w.adj||{})[side]||"muro lateral";
       g+=`<rect x="${X(xv)}" y="${Y(m.h)}" width="${vis*S}" height="${m.h*S}" fill="${INNER}" stroke="${WOOD_S}" stroke-width="1.5"/>
       <rect x="${X(xv)}" y="${Y(z)}" width="${vis*S}" height="${z*S}" fill="${WOOD}" stroke="${WOOD_S}"/>
       <rect x="${X(xh)}" y="${Y(m.h)}" width="${hid*S}" height="${m.h*S}" fill="url(#hatch${w.id})" stroke="#9a8d7b" stroke-dasharray="4 3"/>
       ${ledH(X(xv)+2,X(xv+vis)-2,Y(m.h)+4)}
       <line x1="${X(xv)+(side==="der"?4:0)}" y1="${Y(ry)}" x2="${X(xv+vis)-(side==="der"?0:4)}" y2="${Y(ry)}" stroke="#555" stroke-width="3" stroke-linecap="round"/>
       <line x1="${X(xh)+(side==="der"?0:4)}" y1="${Y(ry)}" x2="${X(xh+hid)-(side==="der"?4:0)}" y2="${Y(ry)}" stroke="#555" stroke-width="2" stroke-dasharray="5 4"/>
-      <text x="${X(xv+vis/2)}" y="${Y(ry)+16}" text-anchor="middle" font-size="10" fill="#5d5346">Tubo en L</text>
+      <text x="${X(xv+vis/2)}" y="${Y(ry)+16}" text-anchor="middle" font-size="9.5" fill="#5d5346">Tubo en L a ${ry}</text>
       <text x="${X(xh+hid/2)}" y="${Y(m.h/2)-8}" text-anchor="middle" font-size="11" fill="#5d5346">Esquina con</text>
       <text x="${X(xh+hid/2)}" y="${Y(m.h/2)+6}" text-anchor="middle" font-size="11" fill="#5d5346">${adj}</text>
       <text x="${X(xh+hid/2)}" y="${Y(m.h/2)+20}" text-anchor="middle" font-size="11" ${MONO} fill="#5d5346">(${hid})</text>
       <text x="${X(m.x+m.w/2)}" y="${Y(m.h)-8}" text-anchor="middle" font-size="12" font-weight="600">${m.label}</text>`;
       g+=dimH(X(xv),X(xv+vis),Y(0)+26,vis);
       g+=dimH(X(xh),X(xh+hid),Y(0)+26,hid,true,"#8a7a64");
-      g+=dimH(X(m.x),X(m.x+m.w),Y(0)+54,`${m.w}×${m.w}`,true,"#8a5a34");
+      g+=dimH(X(m.x),X(m.x+m.w),Y(0)+54,`${m.w}×${m.w} · fondo ${m.d}`,true,"#8a5a34");
       return;
     }
-    if(m.type!=="tocador") g+=`<rect x="${X(m.x)}" y="${Y(m.h)}" width="${m.w*S}" height="${m.h*S}" fill="${INNER}" stroke="${WOOD_S}" stroke-width="1.5"/>
+    if(m.type==="asiento"){
+      const top=m.h, ch=5;
+      g+=`<rect x="${X(m.x)}" y="${Y(w.height)}" width="${m.w*S}" height="${(w.height-top-ch)*S}" fill="url(#hatch${w.id})" stroke="#9a8d7b" stroke-dasharray="4 3"/>
+      <text x="${X(m.x+m.w/2)}" y="${Y(140)}" text-anchor="middle" font-size="11" fill="#5d5346">Muro forrado</text>
+      <text x="${X(m.x+m.w/2)}" y="${Y(140)+14}" text-anchor="middle" font-size="10" fill="#8a7a64">hasta plafón</text>
+      <rect x="${X(m.x)}" y="${Y(top)}" width="${m.w*S}" height="${top*S}" fill="${INNER}" stroke="${WOOD_S}" stroke-width="1.5"/>
+      <rect x="${X(m.x)}" y="${Y(z)}" width="${m.w*S}" height="${z*S}" fill="${WOOD}" stroke="${WOOD_S}"/>
+      <rect x="${X(m.x)+1}" y="${Y(top+ch)}" width="${m.w*S-2}" height="${ch*S}" rx="6" fill="#d9d2c6" stroke="#9a8d7b"/>
+      <text x="${X(m.x+m.w/2)}" y="${Y(top+ch)+9}" text-anchor="middle" font-size="9" fill="#5d5346">cojín</text>`;
+      sp.shelves.forEach(yy=>{ g+=shelfL(m,yy); });
+      [[z+1.5,sp.shelves[0]],[sp.shelves[0]+1.5,top-1.5]].forEach(([a,b])=>{ g+=`<text x="${X(m.x+m.w/2)}" y="${Y((a+b)/2)+4}" text-anchor="middle" font-size="9" fill="#5d5346">zapatos</text>`; });
+      chain(X(m.x+m.w)-8,[[0,z,String(z)],...sp.chain]);
+      g+=dimV(X(m.x+m.w)+14,Y(0),Y(top),top,false,"#8a7a64",10);
+      g+=`<text x="${X(m.x+m.w/2)}" y="${Y(top+ch)-22}" text-anchor="middle" font-size="12" font-weight="600">${m.label}</text>`;
+      g+=`<text x="${X(m.x+m.w/2)}" y="${Y(top+ch)-9}" text-anchor="middle" font-size="10" fill="#8a7a64" ${MONO}>alto ${top} + cojín · fondo ${m.d}</text>`;
+      g+=dimH(X(m.x),X(m.x+m.w),Y(0)+26,f1(m.w));
+      return;
+    }
+    g+=`<rect x="${X(m.x)}" y="${Y(m.h)}" width="${m.w*S}" height="${m.h*S}" fill="${INNER}" stroke="${WOOD_S}" stroke-width="1.5"/>
     <rect x="${X(m.x)}" y="${Y(z)}" width="${m.w*S}" height="${z*S}" fill="${WOOD}" stroke="${WOOD_S}"/>`;
-    if(m.type==="tubular"){
-      g+=ledH(X(m.x)+2,X(m.x+m.w)-2,Y(m.h)+4);
-      [m.h-12, m.h/2].forEach(yy=>{ g+=`<line x1="${X(m.x)+4}" y1="${Y(yy)}" x2="${X(m.x+m.w)-4}" y2="${Y(yy)}" stroke="#555" stroke-width="3" stroke-linecap="round"/>`; });
-    }
-    if(m.type==="cajonero"){
-      const dTop=z+100, n=4, dh=(dTop-z)/n;
-      for(let k=0;k<n;k++){ const y0=z+k*dh;
-        g+=`<rect x="${X(m.x)+2}" y="${Y(y0+dh)+1}" width="${m.w*S-4}" height="${dh*S-2}" fill="${WOOD}" stroke="${WOOD_S}"/>
-        <line x1="${X(m.x+m.w/2)-14}" y1="${Y(y0+dh)+7}" x2="${X(m.x+m.w/2)+14}" y2="${Y(y0+dh)+7}" stroke="${WOOD_S}" stroke-width="2"/>`; }
-      [dTop+(m.h-dTop)/3, dTop+2*(m.h-dTop)/3, dTop].forEach(yy=>{ g+=`<line x1="${X(m.x)+2}" y1="${Y(yy)}" x2="${X(m.x+m.w)-2}" y2="${Y(yy)}" stroke="${WOOD_S}" stroke-width="2"/>`; });
-      g+=ledV(X(m.x)+3,Y(m.h)+3,Y(dTop)-2)+ledV(X(m.x+m.w)-3,Y(m.h)+3,Y(dTop)-2);
-    }
+    if(m.type==="tubular"||m.type==="zaptub") g+=ledH(X(m.x)+2,X(m.x+m.w)-2,Y(m.h)+4);
+    sp.shelves.forEach(yy=>{ g+=shelfL(m,yy); });
+    sp.rods.forEach(yy=>{ g+=rodL(m,yy); });
+    sp.drawers.forEach(d=>{
+      g+=`<rect x="${X(m.x)+3.5}" y="${Y(d.y0+d.f)}" width="${m.w*S-7}" height="${d.f*S}" fill="${WOOD}" stroke="${WOOD_S}"/>
+      <rect x="${X(m.x)+3.5}" y="${Y(d.y0+d.f+d.g)}" width="${m.w*S-7}" height="${d.g*S}" fill="${GOLA}"/>`; });
+    if(m.type==="cajonero") g+=ledV(X(m.x)+3,Y(m.h)+3,Y(sp.shelves[0]+1.5)-2)+ledV(X(m.x+m.w)-3,Y(m.h)+3,Y(sp.shelves[0]+1.5)-2);
     if(m.type==="zapatero"){
-      const nE=5, eTop=z+105, eh=(eTop-z)/nE;
-      for(let k=0;k<nE;k++){ const y0=z+k*eh+3;
-        // repisa extraíble: charola con frente bajo
-        g+=`<line x1="${X(m.x)+3}" y1="${Y(y0)}" x2="${X(m.x+m.w)-3}" y2="${Y(y0)}" stroke="${WOOD_S}" stroke-width="2"/>
-        <rect x="${X(m.x)+3}" y="${Y(y0+6)}" width="${m.w*S-6}" height="${6*S}" fill="${WOOD}" stroke="${WOOD_S}"/>
-        ${[0.2,0.4,0.6,0.8].map(f=>`<ellipse cx="${X(m.x+m.w*f)}" cy="${Y(y0+9)}" rx="${5*S/2.3}" ry="3" fill="#cfc7bb"/>`).join("")}`; }
-      const shelves=[eTop, eTop+(m.h-eTop)/3, eTop+2*(m.h-eTop)/3];
-      shelves.forEach(yy=>{ g+=`<line x1="${X(m.x)+2}" y1="${Y(yy)}" x2="${X(m.x+m.w)-2}" y2="${Y(yy)}" stroke="${WOOD_S}" stroke-width="2.5"/>
-        ${[0.25,0.5,0.75].map(f=>`<ellipse cx="${X(m.x+m.w*f)}" cy="${Y(yy)-5}" rx="${5*S/2.3}" ry="3" fill="#cfc7bb"/>`).join("")}`; });
+      sp.trays.forEach(y0=>{
+        g+=`<rect x="${X(m.x)+3}" y="${Y(y0+7.5)}" width="${m.w*S-6}" height="${6*S}" fill="${WOOD}" stroke="${WOOD_S}"/>
+        ${[0.2,0.4,0.6,0.8].map(f=>`<ellipse cx="${X(m.x+m.w*f)}" cy="${Y(y0+10.5)}" rx="${5*S/2.3}" ry="3" fill="#cfc7bb"/>`).join("")}`; });
+      g+=`<text x="${X(m.x+m.w/2)-10}" y="${Y(60)}" text-anchor="middle" font-size="9" fill="#5d5346">charolas extraíbles</text>`;
       g+=ledV(X(m.x)+3,Y(m.h)+3,Y(z)-2)+ledV(X(m.x+m.w)-3,Y(m.h)+3,Y(z)-2);
-
     }
     if(m.type==="zaptub"){
-      g+=ledH(X(m.x)+2,X(m.x+m.w)-2,Y(m.h)+4);
-      g+=`<line x1="${X(m.x)+4}" y1="${Y(m.h-12)}" x2="${X(m.x+m.w)-4}" y2="${Y(m.h-12)}" stroke="#555" stroke-width="3" stroke-linecap="round"/>`;
-      const sTop=z+100;
-      g+=`<line x1="${X(m.x)+2}" y1="${Y(sTop)}" x2="${X(m.x+m.w)-2}" y2="${Y(sTop)}" stroke="${WOOD_S}" stroke-width="2.5"/>`;
-      for(let k=0;k<5;k++){ const yy=z+k*(sTop-z)/5+2;
-        g+=`<line x1="${X(m.x)+2}" y1="${Y(yy)}" x2="${X(m.x+m.w)-2}" y2="${Y(yy)}" stroke="${WOOD_S}" stroke-width="2"/>
-        ${[0.2,0.4,0.6,0.8].map(f=>`<ellipse cx="${X(m.x+m.w*f)}" cy="${Y(yy)-5}" rx="5" ry="3" fill="#cfc7bb"/>`).join("")}`; }
-      g+=`<text x="${X(m.x+m.w/2)}" y="${Y(sTop+40)}" text-anchor="middle" font-size="10" fill="#5d5346">Colgar</text>
-      <text x="${X(m.x+m.w/2)}" y="${Y(sTop)+14}" text-anchor="middle" font-size="10" fill="#5d5346">Zapatos</text>`;
+      g+=`<text x="${X(m.x+m.w/2)}" y="${Y(150)}" text-anchor="middle" font-size="10" fill="#5d5346">Colgar</text>
+      <text x="${X(m.x+m.w/2)}" y="${Y(60)}" text-anchor="middle" font-size="10" fill="#5d5346">Zapatos</text>`;
     }
-    if(m.type==="zapfijo"){
-      for(let k=1;k<=7;k++){ const yy=z+(m.h-z)*k/8;
-        g+=`<line x1="${X(m.x)+2}" y1="${Y(yy)}" x2="${X(m.x+m.w)-2}" y2="${Y(yy)}" stroke="${WOOD_S}" stroke-width="2.5"/>`; }
-      for(let k=0;k<7;k++){ const yy=z+(m.h-z)*k/8+3;
-        g+=[0.2,0.4,0.6,0.8].map(f=>`<ellipse cx="${X(m.x+m.w*f)}" cy="${Y(yy)-4}" rx="5" ry="3" fill="#cfc7bb"/>`).join(""); }
-    }
-    if(m.type==="entrepanero"){
-      for(let k=1;k<=5;k++){ const yy=z+(m.h-z)*k/6; g+=`<line x1="${X(m.x)+2}" y1="${Y(yy)}" x2="${X(m.x+m.w)-2}" y2="${Y(yy)}" stroke="${WOOD_S}" stroke-width="2.5"/>`; }
-    }
-    if(m.type==="tocador"){
-      g+=`<rect x="${X(m.x)}" y="${Y(m.h)}" width="${m.w*S}" height="${m.h*S}" fill="url(#hatch${w.id})" stroke="#9a8d7b" stroke-dasharray="4 3"/>
-      <rect x="${X(m.x)}" y="${Y(79)}" width="${m.w*S}" height="${3*S}" fill="${WOOD_S}"/>
-      <rect x="${X(m.x)+2}" y="${Y(76)}" width="${m.w*S-4}" height="${18*S}" fill="${WOOD}" stroke="${WOOD_S}"/>
-      <line x1="${X(m.x+m.w/2)-14}" y1="${Y(76)+8}" x2="${X(m.x+m.w/2)+14}" y2="${Y(76)+8}" stroke="${WOOD_S}" stroke-width="2"/>
-      <text x="${X(m.x+m.w/2)}" y="${Y(150)}" text-anchor="middle" font-size="11" fill="#5d5346">Muro forrado</text>
-      <text x="${X(m.x+m.w/2)}" y="${Y(150)+14}" text-anchor="middle" font-size="10" fill="#8a7a64">(sin módulo)</text>
-      <text x="${X(m.x+m.w/2)}" y="${Y(40)}" text-anchor="middle" font-size="10" fill="#8a7a64">Cajón flotado</text>`;
-      g+=dimV(X(m.x+m.w)+14,Y(0),Y(79),79,false,"#8a7a64",10);
-    }
+    chain(X(m.x+m.w)-8,sp.chain);
     g+=`<text x="${X(m.x+m.w/2)}" y="${Y(m.h)-8}" text-anchor="middle" font-size="${m.w<50||m.label.length>14?10:12}" font-weight="600">${m.label}</text>`;
     g+=dimH(X(m.x),X(m.x+m.w),Y(0)+26,f1(m.w));
+    g+=depthT(m,Y(0)+58);
   });
   if(w.upperRow){ const u=w.upperRow, ug=w.gap||0, uw=(w.length-ug)/u.n;
     for(let k=0;k<u.n;k++){ const ux=ug/2+k*uw;
@@ -848,19 +865,25 @@ function elevation(w){
     g+=dimV(X(w.length)+18,Y(0),Y(u.y0),u.y0,false,"#8a7a64",11)+dimV(X(w.length)+18,Y(u.y0),Y(u.y0+u.h),u.h,false,"#8a7a64",11);
   }
   if(w.counter){ const c=w.counter;
-    g+=`<rect x="${X(c.from)}" y="${Y(c.h)}" width="${(c.to-c.from)*S}" height="${c.t*S}" fill="#f2f2f0" stroke="#9a9a96" stroke-width="1.5"/>
-    <text x="${X((c.from+c.to)/2)}" y="${Y(c.h)-6}" text-anchor="middle" font-size="11" fill="#6f6c66">${c.label}</text>`;
+    layout(w).map(m=>({...m,x:m.x+off})).forEach(m=>{ if(!LOW.has(m.type)) return; const a=Math.max(m.x,c.from), b=Math.min(m.x+m.w,c.to); if(b<=a) return; const chh=Math.min(c.h,m.h);
+      g+=`<rect x="${X(a)}" y="${Y(chh)}" width="${(b-a)*S}" height="${c.t*S}" fill="#f2f2f0" stroke="#9a9a96" stroke-width="1.5"/>`; });
+    let ca=c.from, cb=c.to; (w.upper||[]).forEach(u=>{ if(u.x-ca > cb-(u.x+u.w)) cb=Math.min(cb,u.x); else ca=Math.max(ca,u.x+u.w); });
+    g+=`<text x="${X((ca+cb)/2)}" y="${Y(c.h)-6}" text-anchor="middle" font-size="11" fill="#6f6c66">${c.label}</text>`;
     layout(w).filter(m=>m.type==="lavabo").forEach(m=>{
       g+=`<rect x="${X(m.x+m.w/2-25)}" y="${Y(c.h-c.t)}" width="${50*S}" height="${14*S}" rx="8" fill="none" stroke="#7d8a8f" stroke-dasharray="4 3"/>
       <text x="${X(m.x+m.w/2)}" y="${Y(c.h-c.t-14)-4}" text-anchor="middle" font-size="9" fill="#5f6f75">tarja bajo cubierta</text>`; });
   }
   (w.upper||[]).forEach(u=>{
     g+=`<rect x="${X(u.x)}" y="${Y(u.y0+u.h)}" width="${u.w*S}" height="${u.h*S}" fill="${u.sideways?WOOD:INNER}" stroke="${WOOD_S}" stroke-width="1.5"/>`;
-    for(let k=1;k<=3;k++){ const yy=u.y0+u.h*k/4; g+=`<line x1="${X(u.x)+2}" y1="${Y(yy)}" x2="${X(u.x+u.w)-2}" y2="${Y(yy)}" stroke="${WOOD_S}" stroke-width="${u.sideways?1:2.5}" ${u.sideways?'stroke-dasharray="4 3"':""}/>`; }
+    const ush=evenS(u.y0+1.5,u.y0+u.h-1.5,3);
+    ush.forEach(yy=>{ g+=`<line x1="${X(u.x)+2}" y1="${Y(yy+0.75)}" x2="${X(u.x+u.w)-2}" y2="${Y(yy+0.75)}" stroke="${WOOD_S}" stroke-width="${u.sideways?1:2.5}" ${u.sideways?'stroke-dasharray="4 3"':""}/>`; });
+    { const pts=[u.y0+1.5,...ush.flatMap(y=>[y,y+1.5]),u.y0+u.h-1.5]; for(let k=0;k<pts.length;k+=2) g+=dimV(X(u.x)-8,Y(pts[k]),Y(pts[k+1]),f1(pts[k+1]-pts[k]),true,"#7a5a2a",9); }
     if(u.sideways) g+=`<text transform="translate(${X(u.x+u.w/2)+4},${Y(u.y0+u.h/2)}) rotate(-90)" text-anchor="middle" font-size="10" fill="#4a3522">Costado · abre hacia el lavabo</text>`;
     g+=`<text x="${X(u.x+u.w/2)}" y="${Y(u.y0+u.h)-8}" text-anchor="middle" font-size="11" font-weight="600">${u.label}</text>`;
     g+=dimH(X(u.x),X(u.x+u.w),Y(u.y0+u.h)-26,u.w,false);
     g+=dimV(X(u.x+u.w)+14,Y(u.y0),Y(u.y0+u.h),u.h,false,"#8a7a64",10);
+    g+=dimV(X(u.x+u.w)+44,Y(0),Y(u.y0+u.h),`${u.y0+u.h} del piso`,false,"#3a5f8a",10);
+    g+=`<text x="${X(u.x+u.w/2)}" y="${Y(u.y0+u.h)-40}" text-anchor="middle" font-size="9.5" fill="#8a7a64" ${MONO}>${u.w} × fondo ${u.d}</text>`;
   });
   if(w.pipes){ const py=48;
     w.pipes.forEach((px,k)=>{ g+=`<circle cx="${X(px)}" cy="${Y(py)}" r="${k%3===1?6:4.5}" fill="${k%3===1?"#555":"#3a78c2"}" stroke="#fff" stroke-width="1.5"/>`; });
@@ -873,7 +896,7 @@ function elevation(w){
   g+=dimH(X(off),X(off+run),Y(0)+86,`Recorrido total de muebles: ${f1(run)}`);
   if(w.length) g+=dimH(X(0),X(w.length),Y(0)+114,`Largo del muro: ${w.length}`);
   g+=dimV(PL-28,Y(0),Y(w.height),w.height,true);
-  g+=dimV(PL-8,Y(0),Y(10),10,true,"#8a7a64",10);
+  if(!w.low) g+=dimV(PL-8,Y(0),Y(zOf(w)),zOf(w),true,"#8a7a64",10);
   return g+"</svg>";
 }
 
@@ -1031,7 +1054,7 @@ function shade(hex,amt){ // amt -1..1
 const LOWT=new Set(["fijo","cajonbajo","cesto","lavabo","oculto","flotado","vanity1"]);
 function ceilOf(w){ const top = w.upperRow ? w.upperRow.y0+w.upperRow.h+1.5 : 211.5; return Math.max(260, top+20); }
 function wallParts(w, opts={}){
-  const P=[], T=1.5, Z=10;
+  const P=[], T=1.5, Z=zOf(w);
   const B=(u,y,d,du,dy,dd,k)=>{ if(du>0&&dy>0&&dd>0) P.push({t:'box',u,y,d,du,dy,dd,k}); };
   const rod=(u0,u1,y,d)=>P.push({t:'rod',u0,u1,y,d});
   const light=(u,y,d)=>P.push({t:'light',u,y,d});
@@ -1041,7 +1064,7 @@ function wallParts(w, opts={}){
     B(u0,z,0,T,h-z,d,'edge'); B(u1-T,z,0,T,h-z,d,'edge'); B(u0,h-T,0,ww,T,d,'edge');
     B(u0+T,z,0,ww-2*T,T,d,'face'); B(u0+T,z+T,0,ww-2*T,h-z-2*T,0.6,'inner');
     if(zoclo){ B(u0,0,0,ww,Z,d-3,'dark'); B(u0,0,d-3,ww,Z,1.5,'front'); } };
-  const shelves=(u0,ww,d,ys)=>ys.forEach(y=>B(u0+T,y,0,ww-2*T,1.8,d-1,'face'));
+  const shelves=(u0,ww,d,ys)=>ys.forEach(y=>B(u0+T,y,0,ww-2*T,T,d-1,'face'));
   const ledTop=(u0,ww,h,d)=>{ B(u0+T,h-T-0.6,d-5,ww-2*T,0.6,1.5,'led'); light(u0+ww/2,h-10,d-10); };
   const ledSides=(u0,ww,y0,y1,d)=>{ B(u0+T,y0,d-4,0.5,y1-y0,1.2,'led'); B(u0+ww-T-0.5,y0,d-4,0.5,y1-y0,1.2,'led'); light(u0+ww/2,(y0+y1)/2,d-12); };
   const drawers=(u0,ww,y0,y1,d,n)=>{ const dh=(y1-y0)/n; for(let k=0;k<n;k++){ const a=y0+k*dh;
@@ -1061,41 +1084,42 @@ function wallParts(w, opts={}){
   mods_.forEach(m=>{
     if(m.shared && opts.skipShared && opts.skipShared.has(m.shared)) return;
     const u0=m.x, ww=m.w, u1=u0+ww, d=m.d||60, h=m.h||210;
-    if(h>=200 && m.type!=='tocador') tallRanges.push([u0,u1,h,d]);
+    if(h>=150 && m.type!=='asiento') tallRanges.push([u0,u1,h,d]);
+    const sp=spec(m,w);
     if(m.type==='esquinero'){ corner(m,h,60); return; }
     if(LOWT.has(m.type)){
       const hb=h-(m.type==='oculto'&&!w.counter?0:ct);
       if(m.type==='fijo'){ B(u0,0,0,ww,hb,d,'edge'); }
       else if(m.type==='oculto'){ B(u0,0,0,ww,Z,d-3,'dark'); B(u0,0,d-3,ww,Z,1.5,'front'); B(u0,Z,0,ww,hb-Z,d,'edge'); }
-      // Lavabos: frentes y puertas SOBREPUESTOS (tapan los costados), sin gola, zoclo remetido
+      // Lavabos: frentes y puertas SOBREPUESTOS (tapan los costados), gola de madera, zoclo remetido
       const FR=1.8, gp=0.3;
-      const GO=3;  // gola de madera arriba de cada frente
-      const overlay=(y0,y1,n,cols=1)=>{ const fh=(y1-y0)/n, fw=ww/cols;
-        for(let k=0;k<n;k++){ for(let c=0;c<cols;c++) B(u0+c*fw+gp/2, y0+k*fh+gp/2, d, fw-gp, fh-GO-gp, FR, 'front');
-          B(u0, y0+(k+1)*fh-GO, d-1, ww, GO, 1+FR*0.2, 'dark'); } };
-      if(m.type==='vanity1'){ const zh=(m.dh||12)+3.3; B(u0,hb-zh,0,ww,zh,d,'face'); overlay(hb-zh,hb,1); }
-      else if(m.type==='flotado'){ B(u0,30,0,ww,hb-30,d,'face'); overlay(30,hb,1); }
-      else { const u1=u0+ww;
+      const fronts=()=>sp.fronts.forEach(fr=>{ const cols=fr.door?2:1, fw=ww/cols;
+        for(let c=0;c<cols;c++) B(u0+c*fw+gp/2, fr.y0+gp/2, d, fw-gp, fr.f-gp, FR, 'front');
+        if(fr.g) B(u0, fr.y0+fr.f, d-1, ww, fr.g, 1+FR*0.2, 'dark'); });
+      if(m.type==='vanity1'){ B(u0,hb-10,0,ww,10,d,'face'); fronts(); }
+      else if(m.type==='flotado'){ B(u0,30,0,ww,hb-30,d,'face'); }
+      else if(m.type!=='fijo' && m.type!=='oculto'){ const u1=u0+ww;
         B(u0,Z,0,T,hb-Z,d,'edge'); B(u1-T,Z,0,T,hb-Z,d,'edge'); B(u0,hb-T,0,ww,T,d,'edge');
         B(u0+T,Z,0,ww-2*T,T,d,'face'); B(u0+T,Z+T,0,ww-2*T,hb-Z-2*T,0.6,'inner');
         B(u0,0,0,ww,Z,d-5,'dark'); B(u0,0,d-5,ww,Z,1.5,'front');                       // zoclo remetido
-        if(m.type==='cajonbajo') overlay(Z,hb,3);
-        if(m.type==='cesto') overlay(Z,hb,1);
-        if(m.type==='lavabo') overlay(Z,hb,1,2);
+        fronts();
       }
       return;
     }
-    if(m.type==='tocador'){ // sin módulo: muro forrado + cajón flotado con cubierta
-      B(u0,0,0,ww,h+1.5,1.5,'face'); B(u0,76,1.5,ww,3,d-1.5,'face'); B(u0,57.7,1.5,ww,18.3,d-1.5-1.8,'face');
-      B(u0+0.3,58,d-1.8,ww-0.6,15,1.8,'front'); B(u0,73,d-1,ww,3,1,'dark'); return; }
+    if(m.type==='asiento'){ // asiento: muro forrado hasta plafón + cajón abierto para zapatos + cojín
+      B(u0,0,0,ww,ceilOf(w),1.5,'face');
+      B(u0,Z,1.5,T,h-Z,d-1.5,'edge'); B(u0+ww-T,Z,1.5,T,h-Z,d-1.5,'edge'); B(u0,h-T,1.5,ww,T,d-1.5,'edge');
+      B(u0+T,Z,1.5,ww-2*T,T,d-1.5,'face'); sp.shelves.forEach(y=>B(u0+T,y,1.5,ww-2*T,T,d-2.5,'face'));
+      B(u0,0,1.5,ww,Z,d-4.5,'dark'); B(u0,0,d-3,ww,Z,1.5,'front');
+      B(u0+0.5,h,2,ww-1,5,d-2.5,'cushion'); return; }
     shell(u0,ww,h,d);
-    if(m.type==='tubular'){ ledTop(u0,ww,h,d); rod(u0+T,u1-T,h-14,d/2); rod(u0+T,u1-T,h/2,d/2); }
-    if(m.type==='cajonero'){ drawers(u0,ww,Z+T,110,d,4); shelves(u0,ww,d,[110,110+(h-110)/3,110+2*(h-110)/3]); ledSides(u0,ww,112,h-T,d); }
-    if(m.type==='zapatero'){ const n=5, eh=(115-Z-T)/n; for(let k=0;k<n;k++){ const y0=Z+T+k*eh+1.5; B(u0+T+0.3,y0,1,ww-2*T-0.6,1.6,d-4,'face'); B(u0+T+0.3,y0,d-4.5,ww-2*T-0.6,6,1.5,'front'); }
-      shelves(u0,ww,d,[115,115+(h-115)/3,115+2*(h-115)/3]); ledSides(u0,ww,Z+T,h-T,d); }
-    if(m.type==='zaptub'){ ledTop(u0,ww,h,d); rod(u0+T,u1-T,h-14,d/2); shelves(u0,ww,d,[110]); for(let k=0;k<4;k++) shelves(u0,ww,d,[Z+T+22*(k+1)-22+20]); }
-    if(m.type==='zapfijo'){ shelves(u0,ww,d,[1,2,3,4,5,6,7].map(k=>Z+(h-Z)*k/8)); }
-    if(m.type==='entrepanero'){ shelves(u0,ww,d,[1,2,3,4,5].map(k=>Z+(h-Z)*k/6)); }
+    if(m.type==='tubular'){ ledTop(u0,ww,h,d); sp.rods.forEach(y=>rod(u0+T,u1-T,y,d/2)); }
+    if(m.type==='cajonero'){ sp.drawers.forEach(q=>{ B(u0+T+0.2,q.y0+0.2,d-1.8,ww-2*T-0.4,q.f-0.4,1.8,'front'); B(u0+T,q.y0+q.f,d-6,ww-2*T,q.g,0.6,'dark'); }); shelves(u0,ww,d,sp.shelves); ledSides(u0,ww,sp.shelves[0]+T,h-T,d); }
+    if(m.type==='zapatero'){ sp.trays.forEach(t=>{ const y0=t+1.5; B(u0+T+0.3,y0,1,ww-2*T-0.6,1.6,d-4,'face'); B(u0+T+0.3,y0,d-4.5,ww-2*T-0.6,6,1.5,'front'); });
+      shelves(u0,ww,d,sp.shelves); ledSides(u0,ww,Z+T,h-T,d); }
+    if(m.type==='zaptub'){ ledTop(u0,ww,h,d); sp.rods.forEach(y=>rod(u0+T,u1-T,y,d/2)); shelves(u0,ww,d,sp.shelves); }
+    if(m.type==='zapfijo'){ shelves(u0,ww,d,sp.shelves); }
+    if(m.type==='entrepanero'){ shelves(u0,ww,d,sp.shelves); }
   });
   // cubierta (con hueco de tarja en lavabos)
   if(w.counter){ const c=w.counter, y=c.h-c.t;
@@ -1113,7 +1137,7 @@ function wallParts(w, opts={}){
     B(x0,u.y0,0,u.w,T,u.d,'face'); B(x0,u.y0+u.h-T,0,u.w,T,u.d,'edge');
     B(x0,u.y0,0,u.w,u.h,0.6,'inner'); B(x0,u.y0,u.d-T,u.w,u.h,T,'edge');           // fondo contra muro y costado de frente
     B(opensRight?x0:x1-T,u.y0,0,T,u.h,u.d,'edge');                                   // lado cerrado
-    [1,2,3].forEach(k=>B(x0+(opensRight?T:0),u.y0+u.h*k/4,0.6,u.w-T,1.8,u.d-T-0.6,'face'));
+    evenS(u.y0+T,u.y0+u.h-T,3).forEach(y=>B(x0+(opensRight?T:0),y,0.6,u.w-T,T,u.d-T-0.6,'face'));
   });
   // percheros elevables arriba
   if(w.upperRow){ const r=w.upperRow, ug=w.gap||0, uw=(w.length-ug)/r.n;
@@ -1147,7 +1171,7 @@ function finished(w){
       <linearGradient id="mir${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef3f5"/><stop offset=".5" stop-color="#cfd9dd"/><stop offset="1" stop-color="#e6ecee"/></linearGradient>`; }
   const fill=k=>{ if(wire) return '#fff';
     return {face:`url(#g${id}face)`,edge:`url(#g${id}edge)`,inner:`url(#g${id}inner)`,front:`url(#g${id}front)`,dark:shade(base,-0.62),
-      led:'#fff6d8',stone:'#f1efea',sink:'#fbfbfb',metal:'#b8b8b8',mirror:`url(#mir${id})`}[k]||'#ccc'; };
+      led:'#fff6d8',stone:'#f1efea',cushion:'#d9d2c6',sink:'#fbfbfb',metal:'#b8b8b8',mirror:`url(#mir${id})`}[k]||'#ccc'; };
   const items=parts.filter(p=>p.t!=='light').map(p=>({p,key: p.t==='box'? p.d+p.dd : (p.t==='rod'? p.d : 30)})).sort((a,b)=>a.key-b.key);
   let g=`<svg viewBox="0 0 ${L*S+PL+PR} ${CEIL*S+PT+PB}" xmlns="http://www.w3.org/2000/svg"><defs>${defs}</defs>
   <rect x="${X(0)}" y="${Y(CEIL)}" width="${L*S}" height="${CEIL*S}" fill="${wire?'none':'#e9e7e3'}" ${wire?'stroke="#aaa" stroke-dasharray="4 3"':''}/>`;
@@ -1236,7 +1260,7 @@ function renderWall(w,i){
     <h3>Vista de planta</h3>
     ${wallPlan(w)}
     <table><thead><tr><th>#</th><th>Módulo</th><th>Tipo</th><th>Ancho</th><th>Visible</th><th>Alto</th><th>Fondo</th></tr></thead><tbody>
-    ${mods(w).map((m,j)=>`<tr><td>${j+1}</td><td>${m.label}${m.shared?`<br><small>Mismo módulo del Muro ${m.shared}</small>`:""}</td><td>${TYPES[m.type]}${m.type==="zapatero"?"<br><small>5 extraíbles + 3 repisas fijas</small>":m.type==="tocador"?"<br><small>Sin módulo · cajón flotado · espejo no incluido</small>":m.auto?"<br><small>Medida calculada</small>":""}</td><td class="num">${m.type==="esquinero"?m.w+"×"+m.w:m.w}</td><td class="num">${m.type==="esquinero"?(m.vis??30):m.w}</td><td class="num">${m.h}${w.hPC?' <span class="pc">*</span>':""}</td><td class="num">${m.d}</td></tr>`).join("")}
+    ${mods(w).map((m,j)=>`<tr><td>${j+1}</td><td>${m.label}${m.shared?`<br><small>Mismo módulo del Muro ${m.shared}</small>`:""}</td><td>${TYPES[m.type]}${m.type==="zapatero"?"<br><small>5 extraíbles + 3 repisas fijas</small>":m.type==="asiento"?"<br><small>2 espacios para zapato · entrepaño en medio · cojín arriba</small>":m.auto?"<br><small>Medida calculada</small>":""}</td><td class="num">${m.type==="esquinero"?m.w+"×"+m.w:m.w}</td><td class="num">${m.type==="esquinero"?(m.vis??30):m.w}</td><td class="num">${m.h}${w.hPC?' <span class="pc">*</span>':""}</td><td class="num">${m.d}</td></tr>`).join("")}
     ${w.upperRow?Array.from({length:w.upperRow.n},(_,k)=>`<tr><td>↑${k+1}</td><td>${w.upperRow.label} ${k+1}<br><small>Arriba (de ${w.upperRow.y0} a ${w.upperRow.y0+w.upperRow.h})</small></td><td>Perchero elevable</td><td class="num">${f1((w.length-(w.gap||0))/w.upperRow.n)}</td><td class="num">—</td><td class="num">${w.upperRow.h}</td><td class="num">${w.upperRow.d}</td></tr>`).join(""):""}
     ${(w.upper||[]).map(u=>`<tr><td>↑</td><td>${u.label}<br><small>Sobre la cubierta (de ${u.y0} a ${u.y0+u.h})${u.sideways?" · de lado: módulo 40 × 30 girado":""}</small></td><td>Entrepañero</td><td class="num">${u.w}</td><td class="num">—</td><td class="num">${u.h}</td><td class="num">${u.d}</td></tr>`).join("")}
     </tbody><tfoot><tr><td></td><td colspan="2">Recorrido total sobre el muro</td><td class="num">${f1(run)}</td><td class="num">${f1(mods(w).reduce((a,m)=>a+(m.type==="esquinero"?(m.vis??30):m.w),0))}</td><td></td><td></td></tr></tfoot></table>
@@ -1311,6 +1335,7 @@ window.init3D=function(){
     metal:new THREE.MeshStandardMaterial({color:0xd8d8d8,metalness:.9,roughness:.25}),
     led:new THREE.MeshStandardMaterial({color:0xfff1c8,emissive:0xffe1a0,emissiveIntensity:2.2}),
     stone:new THREE.MeshStandardMaterial({color:0xf2f1ed,roughness:.25}),
+    cushion:new THREE.MeshStandardMaterial({color:0xd9d2c6,roughness:.95}),
     sink:new THREE.MeshStandardMaterial({color:0xfbfbfb,roughness:.15}),
     mirror:new THREE.MeshStandardMaterial({color:0xcfdde2,metalness:.8,roughness:.08}),
     wall:new THREE.MeshStandardMaterial({color:0xeceae6,roughness:.95}),
@@ -1357,7 +1382,7 @@ window.init3D=function(){
   sun.castShadow=true; sun.shadow.mapSize.set(2048,2048); Object.assign(sun.shadow.camera,{left:-600,right:600,top:600,bottom:-600,near:10,far:2000}); sun.shadow.bias=-0.0005; scene.add(sun,sun.target);
   function size(){ const r=host.getBoundingClientRect(); renderer.setSize(r.width,r.height,false); camera.aspect=r.width/Math.max(1,r.height); camera.updateProjectionMatrix(); }
   const ro=new ResizeObserver(size); ro.observe(host); size();
-  ctx={renderer,scene,camera,controls,ro,mats,raf:0};
+  ctx={renderer,scene,camera,controls,ro,mats,raf:0}; window.__ctx=ctx;
   const loop=()=>{ ctx.raf=requestAnimationFrame(loop); controls.update(); renderer.render(scene,camera); }; loop();
 };
 if(window.__want3D){ window.__want3D=false; window.init3D(); }
