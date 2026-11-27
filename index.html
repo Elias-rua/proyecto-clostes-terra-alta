@@ -123,7 +123,7 @@ const PROJECT = {
         {label:"Tubular 1",  type:"tubular",  w:78,   h:210, d:60},
         {label:"Cajonero 1", type:"cajonero", w:60,   h:210, d:60},
         {label:"Cajonero 2", type:"cajonero", w:60,   h:210, d:60},
-        {label:"Tubular 2",  type:"tubular",  w:78.5, h:210, d:60},
+        {label:"Tubular 2",  type:"tubular",  w:78.5, h:210, d:60, ajuste:true},
         {label:"Esquinero A-B", type:"esquinero", w:90, vis:30, h:210, d:60, side:"der"}
       ],
       notes: "Esquinero tubular en L de 90 × 90 (medida de respaldos, 60 de fondo) con tubo curvo continuo: de frente solo se ven 30 cm; los otros 60 son la esquina con el Muro B."
@@ -135,7 +135,7 @@ const PROJECT = {
       modules: [
         {label:"Esquinero A-B", type:"esquinero", w:90, vis:30, h:210, d:60, side:"izq", shared:"A"},
         {label:"Zapatero 1",   type:"zapatero",  auto:true, h:210, d:60},
-        {label:"Zapatero 2",   type:"zapatero",  auto:true, h:210, d:60},
+        {label:"Zapatero 2",   type:"zapatero",  auto:true, h:210, d:60, ajuste:true},
         {label:"Esquinero B-C", type:"esquinero", w:90, vis:30, h:210, d:60, side:"der"}
       ],
       notes: "Se descuentan 1.5 cm de holgura de instalación (descuadres). Zapateros: 5 repisas extraíbles para zapato abajo y 3 repisas fijas arriba, como en el render. El Esquinero A-B es el mismo módulo que aparece en el Muro A."
@@ -151,11 +151,11 @@ const PROJECT = {
         {label:"Cajonero 4",  type:"cajonero", w:60,   h:210, d:60},
         {label:"Tubular 4",   type:"tubular",  w:78,   h:210, d:60},
         {label:"Doble tubular 5", type:"tubular", auto:true, h:210, d:60},
-        {label:"Doble tubular 6", type:"tubular", auto:true, h:210, d:60},
+        {label:"Doble tubular 6", type:"tubular", auto:true, h:210, d:60, ajuste:true},
         {label:"Entrepañero", type:"entrepanero", w:40, h:210, d:60},
         {label:"Asiento",     type:"asiento",  w:80,   h:45, d:60}
       ],
-      notes: "Primera parte espejo del Muro A (esquinero, 78.5, 60, 60, 78). Lo de en medio se reparte en partes iguales en dos dobles tubulares. Asiento para cambiarse zapatos (80 × 45 × 60, cojín arriba): adentro dos espacios para zapato con un entrepaño en medio. El muro de atrás va forrado de melamina hasta el plafón. Entrepañero de 40 a toda la altura. Holgura de instalación de 1.5 cm."
+      notes: "Primera parte espejo del Muro A (esquinero, 78.5, 60, 60, 78). Lo de en medio se reparte en partes iguales en dos dobles tubulares. Asiento para cambiarse zapatos (80 × 45 × 60, cojín arriba): interior de 75.5; del lado del entrepañero el costado es de 35 y va sentado sobre el zoclo de madera; del lado libre son 2 costados de 45 (doble grosor, 3 cm) que llegan hasta el piso. Adentro dos espacios para zapato con un entrepaño en medio. El costado del entrepañero arriba del asiento lleva enchape de 155 × 60. El muro de atrás va forrado de melamina hasta el plafón. Entrepañero de 40 a toda la altura. Holgura de instalación de 1.5 cm."
     },
     {
       id: "L", name: "Muro lavabos", render: "img/render-lavabos.jpg", low: true,
@@ -196,27 +196,27 @@ const ROOM1 = {
   walls: [
     {
       id: "A", name: "Muro A — Entrepañero y tubular", render: "img/r1-muro-a.jpg",
-      length: 236.9, height: 210, gap: 1.5, gapSide: "izq",
+      length: 236.9, height: 210, gap: 1.9, gapSide: "izq",
       adj: { izq: "Muro lavabos", der: "Muro B" },
       modules: [
         {label:"Entrepañero", type:"entrepanero", w:40, h:210, d:60},
-        {label:"Doble tubular", type:"tubular", auto:true, h:210, d:60},
+        {label:"Doble tubular", type:"tubular", auto:true, h:210, d:60, ajuste:true},
         {label:"Esquinero A-B", type:"esquinero", w:90, vis:30, h:210, d:60, side:"der"}
       ],
-      notes: "Lo de en medio es menos de 120, por eso queda un solo doble tubular (si fuera más de 120 se divide en dos). Holgura de instalación de 1.5 cm del lado del muro de lavabos."
+      notes: "Lo de en medio es menos de 120, por eso queda un solo doble tubular (si fuera más de 120 se divide en dos). Doble tubular de 105 (mueble de ajuste, se arma en obra). Holgura de instalación de 1.9 cm del lado del muro de lavabos."
     },
     {
       id: "B", name: "Muro B — Zapateros y cajoneros", render: "img/r1-muro-b.jpg",
-      length: 412, height: 210, gap: 1.5, gapSide: "der",
+      length: 412, height: 210, gap: 2, gapSide: "der",
       adj: { izq: "Muro A", der: "Muro del baño" },
       modules: [
         {label:"Esquinero A-B", type:"esquinero", w:90, vis:30, h:210, d:60, side:"izq", shared:"A"},
-        {label:"Zapatero tubular 1", type:"zaptub", auto:true, h:210, d:60},
+        {label:"Zapatero tubular 1", type:"zaptub", w:100, h:210, d:60},
         {label:"Cajonero 1", type:"cajonero", w:60, h:210, d:60},
         {label:"Cajonero 2", type:"cajonero", w:60, h:210, d:60},
-        {label:"Zapatero tubular 2", type:"zaptub", auto:true, h:210, d:60}
+        {label:"Zapatero tubular 2", type:"zaptub", auto:true, h:210, d:60, ajuste:true}
       ],
-      notes: "Zapatero tubular: tubo para colgar arriba y repisas para zapato abajo, como en el render. Cajoneros: 4 cajones abajo y repisas abiertas arriba. El Esquinero A-B es el mismo módulo del Muro A. Holgura de instalación 1.5 cm."
+      notes: "Zapatero tubular: tubo para colgar arriba y repisas para zapato abajo, como en el render. Cajoneros: 4 cajones abajo y repisas abiertas arriba. El Esquinero A-B es el mismo módulo del Muro A. Zapateros tubulares de 100; el de la derecha es el mueble de ajuste (se arma en obra). Holgura de instalación 2 cm."
     }
   ],
 };
@@ -247,14 +247,14 @@ const ROOM2 = {
       id: "A", name: "Muro A — Tubulares y cajoneros", render: "img/r2-muro-a.jpg",
       length: 418.7, height: 210, gap: 3.7, gapSide: "ambos",
       modules: [
-        {label:"Doble tubular 1", type:"tubular", auto:true, h:210, d:60},
-        {label:"Doble tubular 2", type:"tubular", auto:true, h:210, d:60},
+        {label:"Doble tubular 1", type:"tubular", w:74, h:210, d:60},
+        {label:"Doble tubular 2", type:"tubular", w:73.5, h:210, d:60},
         {label:"Cajonero 1", type:"cajonero", w:60, h:210, d:60},
         {label:"Cajonero 2", type:"cajonero", w:60, h:210, d:60},
-        {label:"Doble tubular 3", type:"tubular", auto:true, h:210, d:60},
-        {label:"Doble tubular 4", type:"tubular", auto:true, h:210, d:60}
+        {label:"Doble tubular 3", type:"tubular", w:74, h:210, d:60},
+        {label:"Doble tubular 4", type:"tubular", auto:true, h:210, d:60, ajuste:true}
       ],
-      notes: "3.7 cm de juego de instalación (repartido 1.85 de cada lado). Los dos cajoneros de 60 van al centro y los 4 dobles tubulares son del mismo tamaño. Cajoneros con 4 cajones abajo y repisas abiertas arriba, como en el render."
+      notes: "3.7 cm de juego de instalación (repartido 1.85 de cada lado). Los dos cajoneros de 60 van al centro; de cada lado un doble tubular de 74 y uno de 73.5. El de 73.5 de la derecha es el mueble de ajuste (se arma en obra). Cajoneros con 4 cajones abajo y repisas abiertas arriba, como en el render."
     },
     {
       id: "L", name: "Muro lavabos", render: "img/r2-lavabo.jpg",
@@ -286,16 +286,16 @@ const ROOM3 = {
   walls: [
     {
       id: "A", name: "Muro A — Tubulares y cajoneros", render: "img/r3-muro-a.jpg",
-      length: 355.4, height: 210, gap: 3.6, gapSide: "ambos",
+      length: 355.4, height: 210, gap: 1.4, gapSide: "ambos",
       modules: [
-        {label:"Doble tubular 1", type:"tubular", auto:true, h:210, d:60},
-        {label:"Doble tubular 2", type:"tubular", auto:true, h:210, d:60},
+        {label:"Doble tubular 1", type:"tubular", w:58, h:210, d:60},
+        {label:"Doble tubular 2", type:"tubular", w:58, h:210, d:60},
         {label:"Cajonero 1", type:"cajonero", w:60, h:210, d:60},
         {label:"Cajonero 2", type:"cajonero", w:60, h:210, d:60},
-        {label:"Doble tubular 3", type:"tubular", auto:true, h:210, d:60},
-        {label:"Doble tubular 4", type:"tubular", auto:true, h:210, d:60}
+        {label:"Doble tubular 3", type:"tubular", w:58, h:210, d:60},
+        {label:"Doble tubular 4", type:"tubular", auto:true, h:210, d:60, ajuste:true}
       ],
-      notes: "3.6 cm de juego de instalación (1.8 de cada lado). Cajoneros de 60 al centro y 2 dobles tubulares de cada lado, todos del mismo tamaño."
+      notes: "1.4 cm de juego de instalación (0.7 de cada lado). Cajoneros de 60 al centro; dobles tubulares de 58 y el último de la derecha de 60, que es el mueble de ajuste (se arma en obra)."
     },
     {
       id: "Z", name: "Zapateras", render: "img/r3-lavabo.jpg",
@@ -337,7 +337,7 @@ const ROOMH = {
       length: 235.6, height: 298, gap: 3, gapSide: "ambos", zoclo: 5,
       modules: [
         {label:"Doble tubular 1", type:"tubular", auto:true, h:195, d:60},
-        {label:"Doble tubular 2", type:"tubular", auto:true, h:195, d:60},
+        {label:"Doble tubular 2", type:"tubular", auto:true, h:195, d:60, ajuste:true},
         {label:"Cajonero", type:"cajonero", w:60, h:195, d:60},
         {label:"Entrepañero", type:"entrepanero", w:50, h:195, d:60}
       ],
@@ -350,7 +350,7 @@ const ROOMH = {
 const ROOMS = { principal: PROJECT, rec1: ROOM1, rec2: ROOM2, rec3: ROOM3, huespedes: ROOMH };
 /* ================================= */
 
-const KEY_BASE="medidas_v24_";
+const KEY_BASE="medidas_v25_";
 let roomId = (location.hash||"").replace("#","");
 if(!ROOMS[roomId]) roomId="principal";
 let KEY=KEY_BASE+roomId, data;
@@ -815,6 +815,9 @@ function elevation(w){
       <text x="${X(m.x+m.w/2)}" y="${Y(140)+14}" text-anchor="middle" font-size="10" fill="#8a7a64">hasta plafón</text>
       <rect x="${X(m.x)}" y="${Y(top)}" width="${m.w*S}" height="${top*S}" fill="${INNER}" stroke="${WOOD_S}" stroke-width="1.5"/>
       <rect x="${X(m.x)}" y="${Y(z)}" width="${m.w*S}" height="${z*S}" fill="${WOOD}" stroke="${WOOD_S}"/>
+      <rect x="${X(m.x+m.w-3)}" y="${Y(top)}" width="${3*S}" height="${top*S}" fill="${WOOD_S}"/>
+      <text x="${X(m.x+3)}" y="${Y(z)-4}" font-size="8.5" fill="#5d5346">costado 35 sobre zoclo</text>
+      <text x="${X(m.x+m.w-4)}" y="${Y(z)+12}" text-anchor="end" font-size="8.5" fill="#5d5346">2 × 45 al piso</text>
       <rect x="${X(m.x)+1}" y="${Y(top+ch)}" width="${m.w*S-2}" height="${ch*S}" rx="6" fill="#d9d2c6" stroke="#9a8d7b"/>
       <text x="${X(m.x+m.w/2)}" y="${Y(top+ch)+9}" text-anchor="middle" font-size="9" fill="#5d5346">cojín</text>`;
       sp.shelves.forEach(yy=>{ g+=shelfL(m,yy); });
@@ -848,6 +851,8 @@ function elevation(w){
     }
     chain(X(m.x+m.w)-8,sp.chain);
     g+=`<text x="${X(m.x+m.w/2)}" y="${Y(m.h)-8}" text-anchor="middle" font-size="${m.w<50||m.label.length>14?10:12}" font-weight="600">${m.label}</text>`;
+    if(m.ajuste){ g+=`<rect x="${X(m.x)+2}" y="${Y(m.h)+2}" width="${m.w*S-4}" height="${m.h*S-4}" fill="none" stroke="#c2671a" stroke-width="2" stroke-dasharray="7 4"/>
+      <text x="${X(m.x+m.w/2)}" y="${Y(0)+72}" text-anchor="middle" font-size="10" font-weight="700" fill="#c2671a">AJUSTE · se arma en obra</text>`; }
     g+=dimH(X(m.x),X(m.x+m.w),Y(0)+26,f1(m.w));
     g+=depthT(m,Y(0)+58);
   });
@@ -1033,7 +1038,7 @@ function calcBox(w){
   const fixed=w.modules.filter(m=>!m.auto), util=w.length-(w.gap||0), resto=util-fixed.reduce((a,m)=>a+m.w,0);
   return `<div class="calc">Muro ${w.length} − holgura ${w.gap||0} = <b>${f1(util)}</b> útiles<br>
   ${f1(util)} − módulos fijos (${fixed.map(m=>f1(m.w)).join(" + ")}) = <b>${f1(resto)}</b><br>
-  ${auto.length>1?f1(resto)+" ÷ "+auto.length+" = ":"Módulo de en medio = "}<b>${f1(resto/auto.length)} cm ${auto.length>1?"cada uno":""}</b>${resto>120&&auto.length>1?" (más de 120 → se divide en 2)":""}${auto.length===1&&resto<=120?" (menos de 120 → un solo módulo)":""}</div>`;
+  ${auto.length>1?f1(resto)+" ÷ "+auto.length+" = ":(auto[0].ajuste?"Mueble de ajuste (se arma en obra) = ":"Módulo de en medio = ")}<b>${f1(resto/auto.length)} cm ${auto.length>1?"cada uno":""}</b>${resto>120&&auto.length>1?" (más de 120 → se divide en 2)":""}${auto.length===1&&resto<=120&&!auto[0].ajuste?" (menos de 120 → un solo módulo)":""}</div>`;
 }
 
 
@@ -1108,9 +1113,9 @@ function wallParts(w, opts={}){
     }
     if(m.type==='asiento'){ // asiento: muro forrado hasta plafón + cajón abierto para zapatos + cojín
       B(u0,0,0,ww,ceilOf(w),1.5,'face');
-      B(u0,Z,1.5,T,h-Z,d-1.5,'edge'); B(u0+ww-T,Z,1.5,T,h-Z,d-1.5,'edge'); B(u0,h-T,1.5,ww,T,d-1.5,'edge');
+      B(u0,Z,1.5,T,h-Z,d-1.5,'edge'); B(u0+ww-2*T,0,1.5,2*T,h,d-1.5,'edge'); B(u0,h-T,1.5,ww,T,d-1.5,'edge');
       B(u0+T,Z,1.5,ww-2*T,T,d-1.5,'face'); sp.shelves.forEach(y=>B(u0+T,y,1.5,ww-2*T,T,d-2.5,'face'));
-      B(u0,0,1.5,ww,Z,d-4.5,'dark'); B(u0,0,d-3,ww,Z,1.5,'front');
+      B(u0,0,1.5,ww-2*T,Z,d-4.5,'dark'); B(u0,0,d-3,ww-2*T,Z,1.5,'front');
       B(u0+0.5,h,2,ww-1,5,d-2.5,'cushion'); return; }
     shell(u0,ww,h,d);
     if(m.type==='tubular'){ ledTop(u0,ww,h,d); sp.rods.forEach(y=>rod(u0+T,u1-T,y,d/2)); }
@@ -1260,7 +1265,7 @@ function renderWall(w,i){
     <h3>Vista de planta</h3>
     ${wallPlan(w)}
     <table><thead><tr><th>#</th><th>Módulo</th><th>Tipo</th><th>Ancho</th><th>Visible</th><th>Alto</th><th>Fondo</th></tr></thead><tbody>
-    ${mods(w).map((m,j)=>`<tr><td>${j+1}</td><td>${m.label}${m.shared?`<br><small>Mismo módulo del Muro ${m.shared}</small>`:""}</td><td>${TYPES[m.type]}${m.type==="zapatero"?"<br><small>5 extraíbles + 3 repisas fijas</small>":m.type==="asiento"?"<br><small>2 espacios para zapato · entrepaño en medio · cojín arriba</small>":m.auto?"<br><small>Medida calculada</small>":""}</td><td class="num">${m.type==="esquinero"?m.w+"×"+m.w:m.w}</td><td class="num">${m.type==="esquinero"?(m.vis??30):m.w}</td><td class="num">${m.h}${w.hPC?' <span class="pc">*</span>':""}</td><td class="num">${m.d}</td></tr>`).join("")}
+    ${mods(w).map((m,j)=>`<tr><td>${j+1}</td><td>${m.label}${m.shared?`<br><small>Mismo módulo del Muro ${m.shared}</small>`:""}${m.ajuste?`<br><small style="color:#c2671a;font-weight:600">Mueble de ajuste · se arma en obra</small>`:""}</td><td>${TYPES[m.type]}${m.type==="zapatero"?"<br><small>5 extraíbles + 3 repisas fijas</small>":m.type==="asiento"?"<br><small>2 espacios para zapato · entrepaño en medio · cojín arriba</small>":m.auto?"<br><small>Medida calculada</small>":""}</td><td class="num">${m.type==="esquinero"?m.w+"×"+m.w:m.w}</td><td class="num">${m.type==="esquinero"?(m.vis??30):m.w}</td><td class="num">${m.h}${w.hPC?' <span class="pc">*</span>':""}</td><td class="num">${m.d}</td></tr>`).join("")}
     ${w.upperRow?Array.from({length:w.upperRow.n},(_,k)=>`<tr><td>↑${k+1}</td><td>${w.upperRow.label} ${k+1}<br><small>Arriba (de ${w.upperRow.y0} a ${w.upperRow.y0+w.upperRow.h})</small></td><td>Perchero elevable</td><td class="num">${f1((w.length-(w.gap||0))/w.upperRow.n)}</td><td class="num">—</td><td class="num">${w.upperRow.h}</td><td class="num">${w.upperRow.d}</td></tr>`).join(""):""}
     ${(w.upper||[]).map(u=>`<tr><td>↑</td><td>${u.label}<br><small>Sobre la cubierta (de ${u.y0} a ${u.y0+u.h})${u.sideways?" · de lado: módulo 40 × 30 girado":""}</small></td><td>Entrepañero</td><td class="num">${u.w}</td><td class="num">—</td><td class="num">${u.h}</td><td class="num">${u.d}</td></tr>`).join("")}
     </tbody><tfoot><tr><td></td><td colspan="2">Recorrido total sobre el muro</td><td class="num">${f1(run)}</td><td class="num">${f1(mods(w).reduce((a,m)=>a+(m.type==="esquinero"?(m.vis??30):m.w),0))}</td><td></td><td></td></tr></tfoot></table>
