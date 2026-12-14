@@ -146,12 +146,12 @@ const PROJECT = {
       adj: { izq: "Muro B", der: "Muro lavabos" },
       modules: [
         {label:"Esquinero B-C", type:"esquinero", w:90, vis:30, h:210, d:60, side:"izq", shared:"B"},
-        {label:"Tubular 3",   type:"tubular",  w:78.5, h:210, d:60},
+        {label:"Tubular 3",   type:"tubular",  w:78.5, h:210, d:60, ajuste:true},
         {label:"Cajonero 3",  type:"cajonero", w:60,   h:210, d:60},
         {label:"Cajonero 4",  type:"cajonero", w:60,   h:210, d:60},
         {label:"Tubular 4",   type:"tubular",  w:78,   h:210, d:60},
         {label:"Doble tubular 5", type:"tubular", auto:true, h:210, d:60},
-        {label:"Doble tubular 6", type:"tubular", auto:true, h:210, d:60, ajuste:true},
+        {label:"Doble tubular 6", type:"tubular", auto:true, h:210, d:60},
         {label:"Entrepañero", type:"entrepanero", w:40, h:210, d:60},
         {label:"Asiento",     type:"asiento",  w:80,   h:45, d:60}
       ],
@@ -350,7 +350,7 @@ const ROOMH = {
 const ROOMS = { principal: PROJECT, rec1: ROOM1, rec2: ROOM2, rec3: ROOM3, huespedes: ROOMH };
 /* ================================= */
 
-const KEY_BASE="medidas_v25_";
+const KEY_BASE="medidas_v26_";
 let roomId = (location.hash||"").replace("#","");
 if(!ROOMS[roomId]) roomId="principal";
 let KEY=KEY_BASE+roomId, data;
